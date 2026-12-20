@@ -1,7 +1,7 @@
 namespace locale_list;
 
 import std;
-import .internal.core;
+import .internal.locale_list_core;
 
 struct ListFormat {
     ok:              bool = false,
@@ -26,5 +26,5 @@ fn format_list(count: i64, mode: i64) -> ListFormat {
         return ListFormat { ok: true, rc: 0, commas: c, has_conjunction: false };
     }
     let commas = if count >= 3 { count - 2 } else { 0 };
-    return ListFormat { ok: true, rc: 0, commas: commas, has_conjunction: core::needs_conjunction(count, mode) };
+    return ListFormat { ok: true, rc: 0, commas: commas, has_conjunction: locale_list_core::needs_conjunction(count, mode) };
 }

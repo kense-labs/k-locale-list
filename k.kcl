@@ -1,6 +1,6 @@
 package {
     name = "locale_list"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1312 K 自然语言列表 (用户界面 / 国际化与无障碍)"
