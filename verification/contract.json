@@ -1,0 +1,8 @@
+{
+  "scope": "自然语言列表连接器（并列/析取），按项数计算逗号分隔数与牛津连接词使用标志。",
+  "domain": "元素项数与连接模式（and/or/unit）共 36 组自然语言列表验证。",
+  "mutant": [
+    "    let commas = if count >= 3 { count - 2 } else { 0 };",
+    "    let commas = 0;"
+  ]
+}
