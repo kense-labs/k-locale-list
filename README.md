@@ -1,6 +1,6 @@
 # k-locale-list
 
-K1312 · 自然语言列表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1312 · 自然语言列表 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 自然语言列表连接器（并列/析取），按项数计算逗号分隔数与牛津连接词使用标志。
 
@@ -11,7 +11,7 @@ K1312 · 自然语言列表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import locale_list;`：
 
 ```sh
-k add kense-labs/k-locale-list --version "^0.1.0"
+k add kense-labs/k-locale-list --version "^0.1.1"
 k lock
 k audit
 ```
