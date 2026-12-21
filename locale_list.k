@@ -10,14 +10,14 @@ struct ListFormat {
     has_conjunction: bool = false,
 }
 
-fn list_diagnostic(rc: i64) -> const u8[:] {
+inline fn list_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_list_mode_or_count"; }
     return "unknown_error";
 }
 
 // mode: 0=conjunction("and"), 1=disjunction("or"), 2=unit(comma only)
-fn format_list(count: i64, mode: i64) -> ListFormat {
+inline fn format_list(count: i64, mode: i64) -> ListFormat {
     if count < 0 || mode < 0 || mode > 2 {
         return ListFormat { ok: false, rc: 1, .. };
     }
